@@ -67,13 +67,21 @@
 <p>Depending on your device settings, Android may include some WaveStudio Pro app data in its own backup and device-to-device transfer features. This can include app settings such as recording preferences, your selected theme and your favourites. These backups are created and managed by Android and your backup provider. The developer does not receive them and has no access to them.</p>
 <p>The app excludes its private working audio and recovery exports from Android app backup and transfer. Completed recordings in the shared Music folder are not part of the app’s own backup, but a separate backup, sync or file-transfer service that you have set up may copy them.</p>
 </section>
-<section id="section-9" aria-labelledby="heading-9">
-<h2 id="heading-9">9. Data collection and third-party services</h2>
-<p>WaveStudio Pro does not collect or transmit your recordings, settings or personal information to the developer. The app operates without developer servers, advertising networks, analytics trackers, crash-reporting SDKs or user accounts. The developer does not sell your personal data or share it with third parties for advertising or marketing purposes. Information may be accessible to Android services and applications you authorize, as described in this policy.</p>
-<p>The app may generate local diagnostic logs to assist in reliable operation. WaveStudio Pro does not automatically transmit these logs to the developer.</p>
-<p>Information is accessible outside the app only through the mechanisms described in this policy: explicit user-initiated sharing, Android backup and device transfer services, shared storage access by user-authorized apps, and generic playback metadata exposed to Android media controls and authorized notification listeners. Google Play and Android separately process platform information under Google’s privacy policies.</p>
-<p>This Privacy Policy is accessible within the app under About › Privacy Policy.</p>
-</section>
+    <section id="section-9" aria-labelledby="heading-9">
+        <h2 id="heading-9">9. Data collection and third-party services</h2>
+
+        <p>WaveStudio Pro does not collect or transmit your recordings, settings or personal information to the developer. The app operates without developer servers, advertising networks, analytics trackers, crash-reporting SDKs or user accounts. The developer does not sell your personal data or share it with third parties for advertising or marketing purposes. Information may be accessible to Android system services and authorized applications, as described in this policy.</p>
+
+        <p>The app may generate local diagnostic logs to assist in reliable operation. WaveStudio Pro does not automatically transmit these logs to the developer.</p>
+
+        <p>During audio playback, WaveStudio Pro may provide the recording's display name, the WaveStudio Pro app name, generic branded artwork, playback duration, playback position and playback status to Android's media services and authorized media controllers. This information may be visible in the notification panel, on the lock screen, to authorized notification listeners or on compatible connected devices, depending on your device and system settings.</p>
+
+        <p>WaveStudio Pro uses opaque playback identifiers and does not expose recording file paths or storage URIs through its media session metadata. Authorized external media controllers are granted limited playback controls and are not provided direct access to recording files through the media session.</p>
+
+        <p>Information is accessible outside the app only through the mechanisms described in this policy: explicit user-initiated sharing, Android backup and device transfer services, shared storage access by user-authorized apps, and playback metadata exposed to Android media services, authorized media controllers and authorized notification listeners. Google Play and Android separately process platform information under Google’s privacy policies.</p>
+
+        <p>This Privacy Policy is accessible within the app under About › Privacy Policy.</p>
+    </section>
 <section id="section-10" aria-labelledby="heading-10">
 <h2 id="heading-10">10. Data security</h2>
 <p>Recordings in progress, recovery data and temporary enhancement files are stored in the app’s private storage directory, which Android isolates from other apps. The app’s internal services and FileProvider components restrict access by default and grant access only to user-selected files via temporary URI permissions during explicit sharing.</p>
