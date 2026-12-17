@@ -1,2 +1,2 @@
 # wavestudio-pro
-WaveStudio Product Page
+WaveStudio Product Pagee
